@@ -1,0 +1,75 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa,sorting=nyt]{biblatex}
+\usepackage{times}
+\usepackage{setspace}
+\usepackage{geometry}
+\usepackage{titlesec}
+\usepackage{longtable}
+
+\geometry{letterpaper, margin=1in}
+\setstretch{2}
+\addbibresource{referencias.bib}
+
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{1em}{}
+
+\title{\textbf{Ciberseguridad, seguridad informática y seguridad de la información}}
+\author{Gerson Escobar}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section*{Resumen}
+La protección de la información y de los sistemas tecnológicos se ha convertido en un desafío esencial en la era digital. Sin embargo, los términos \textit{ciberseguridad}, \textit{seguridad informática} y \textit{seguridad de la información} suelen emplearse como sinónimos, cuando en realidad representan alcances distintos. Este documento analiza sus diferencias, puntos en común y relevancia en el contexto actual, brindando una perspectiva clara para su comprensión y aplicación en organizaciones.
+
+\section{Introducción}
+La información es uno de los activos más valiosos de cualquier institución. Protegerla implica no solo asegurar los sistemas informáticos, sino también garantizar que los datos, en cualquier formato, permanezcan confidenciales, íntegros y disponibles. En este marco, resulta necesario distinguir entre seguridad de la información, seguridad informática y ciberseguridad, ya que cada concepto abarca diferentes niveles de alcance (Whitman \& Mattord, 2021).
+
+\section{Seguridad de la información}
+La seguridad de la información es el concepto más amplio. Su propósito es proteger cualquier tipo de información, independientemente de que se encuentre en formato digital, físico o verbal. Este enfoque se apoya en la triada de la \textbf{confidencialidad, integridad y disponibilidad}, también conocida como CIA.  
+Ejemplos: control de acceso a archivos impresos, gestión de credenciales, políticas de respaldo documental y protección de registros médicos en papel.
+
+\section{Seguridad informática}
+La seguridad informática constituye una rama de la seguridad de la información, enfocada en el ámbito digital. Se centra en proteger los sistemas de cómputo, redes locales y equipos frente a amenazas como virus, accesos no autorizados o pérdida de datos.  
+Medidas comunes incluyen: antivirus, firewalls, encriptación de discos, copias de seguridad y gestión de usuarios dentro de un servidor.
+
+\section{Ciberseguridad}
+La ciberseguridad es un subconjunto especializado de la seguridad informática, orientado a los riesgos que surgen en el ciberespacio, es decir, en entornos conectados a internet. Sus objetivos incluyen prevenir ataques externos como el \textit{phishing}, el \textit{ransomware}, los ataques de denegación de servicio (DDoS) y el robo de identidad.  
+Ejemplo: proteger la banca en línea contra fraudes electrónicos o asegurar comunicaciones en una empresa mediante redes privadas virtuales (VPN).
+
+\section{Comparación de enfoques}
+\begin{longtable}{|p{3cm}|p{4cm}|p{4cm}|p{4cm}|}
+\hline
+\textbf{Concepto} & \textbf{Alcance} & \textbf{Ejemplos de aplicación} & \textbf{Principales amenazas} \\
+\hline
+Seguridad de la información & Protege datos en cualquier formato (digital, físico, verbal) & Control de documentos impresos, confidencialidad de reuniones & Pérdida de información, fuga de datos internos \\
+\hline
+Seguridad informática & Protege los sistemas de cómputo y redes locales & Antivirus, firewalls, control de accesos a servidores & Malware, fallos de hardware, accesos no autorizados \\
+\hline
+Ciberseguridad & Protege en entornos conectados a internet & VPN, detección de intrusos, monitoreo en la nube & Phishing, ransomware, ataques DDoS \\
+\hline
+\end{longtable}
+
+\section{Buenas prácticas}
+Para fortalecer cada nivel de seguridad, se recomiendan acciones como:
+\begin{itemize}
+    \item Definir políticas claras de protección de datos y concienciar a los usuarios.
+    \item Implementar autenticación multifactor en accesos críticos.
+    \item Mantener actualizados los sistemas y parches de seguridad.
+    \item Realizar copias de seguridad periódicas en medios seguros.
+    \item Promover simulacros de respuesta ante incidentes de ciberseguridad.
+\end{itemize}
+
+\section{Conclusión}
+Aunque estrechamente relacionadas, la seguridad de la información, la seguridad informática y la ciberseguridad tienen alcances distintos que se complementan. Comprender sus diferencias permite a las organizaciones establecer estrategias integrales que cubran tanto lo físico como lo digital y lo virtual. La protección efectiva requiere no solo tecnología, sino también cultura organizacional y participación activa de todos los usuarios.
+
+\section{URL GIT}
+\href{https://github.com/GersonEscobar99/temas-de-seguridad.git} 
+
+\printbibliography
+
+\end{document}
